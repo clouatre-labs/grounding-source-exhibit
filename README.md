@@ -127,4 +127,4 @@ See [CITATION.cff](CITATION.cff). Concept DOI: 10.5281/zenodo.24410380; current 
 
 ## Repository Setup
 
-This repository was created from clouatre-labs/template-exp-repo. Standard labels come from `bash scripts/bootstrap.sh`; the main-branch ruleset mirrors the house pattern (squash-only, deletion and non-fast-forward protection, DCO sign-off, required CI Result / Security Result / Lint markdown checks).
+This repository was created from clouatre-labs/template-exp-repo. Labels are managed org-wide by clouatre-labs/.github; the main-branch ruleset mirrors the house pattern (squash-only, deletion and non-fast-forward protection, DCO sign-off, required CI Result / Security Result / Lint markdown checks).
